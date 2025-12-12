@@ -1,3 +1,5 @@
+#!/usr/bin/env node
+
 /**
  * MCPify: Convert OpenAPI specifications into MCP servers
  */
